@@ -36,7 +36,7 @@ let
   '';
 
   llm-packages = inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system};
-  paseo = inputs.paseo.packages.${pkgs.stdenv.hostPlatform.system};
+  #paseo = inputs.paseo.packages.${pkgs.stdenv.hostPlatform.system};
 
   # nix-alien to run non-NixOS binaries in a compatible FHS environment with
   # all needed shared dependencies
@@ -64,6 +64,7 @@ in
     ../../modules/starship.nix
     #../../modules/vscodium.nix
     ../../modules/tridactyl.nix
+    ../../modules/syncthing.nix
     ../../modules/halloy
   ];
   home.username = "saud";
@@ -105,7 +106,8 @@ in
     llm-packages.kilocode-cli
     llm-packages.cursor-agent
     llm-packages.opencode
-    paseo.paseo
+    #paseo.paseo
+    herdr
     code-cursor
     zed-editor-fhs
     psmisc
@@ -211,6 +213,7 @@ in
     yoshimi
     yabridge
     yabridgectl
+    davinci-resolve
 
     # accounting
     ledger
