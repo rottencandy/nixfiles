@@ -85,6 +85,9 @@ in
   # Enable networking
   networking.networkmanager.enable = true;
 
+  # Enable nftables
+  networking.nftables.enable = true;
+
   # Set your time zone.
   time.timeZone = "Asia/Kolkata";
 
@@ -120,7 +123,7 @@ in
   };
 
   # temp workaround for https://nixpkgs-tracker.ocfox.me/?pr=463373
-  systemd.user.services.orca.wantedBy = lib.mkForce [];
+  systemd.user.services.orca.wantedBy = lib.mkForce [ ];
 
   # Enable qmk hardware support for a normal non-root user
   hardware.keyboard = {
