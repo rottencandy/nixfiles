@@ -227,11 +227,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796442876,
-        "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
+        "lastModified": 1797038586,
+        "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
+        "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
         "type": "github"
       },
       "original": {
@@ -253,11 +253,11 @@
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1796369032,
-        "narHash": "sha256-vlDBVmORUxSWXMd0RFPrPCDaRU1YhL356pt/EEJDZ0U=",
+        "lastModified": 1797036928,
+        "narHash": "sha256-Bb77FXAX8mB8Xwt6b35tGwEE6fYWJA7n+mHywOy3ywc=",
         "owner": "ki-editor",
         "repo": "ki-editor",
-        "rev": "e3d32323d9fc76cc92573a1f4bb7a10d454643fd",
+        "rev": "1237cfd62cbd1dc98dbf46a2df6bc7015ff4a41e",
         "type": "github"
       },
       "original": {
@@ -276,11 +276,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1796437228,
-        "narHash": "sha256-UJJczvgyZ8asVaZ6R707uzR4IhYbvpIW/c+UsohgnUM=",
+        "lastModified": 1796993132,
+        "narHash": "sha256-Y/M9Gz/HSZfmsW3wlGARfJe+W9x+XY3osBjzOyGcAtw=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "23312ae4e156c38d8b4c2a67de6742f2fe48e476",
+        "rev": "2bc8d3a15ef31587a65e7e3804a087eac103b169",
         "type": "github"
       },
       "original": {
@@ -314,11 +314,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796352728,
-        "narHash": "sha256-WCJhx2FSyKfD6WUafVV0uQdMSzxHh6deihCY1P5zvRg=",
+        "lastModified": 1797049287,
+        "narHash": "sha256-/yr7V0tJzNGnTlTKwgC9R4iTCGrxPJGntqD9C9vg/Qw=",
         "owner": "LnL7",
         "repo": "nix-darwin",
-        "rev": "577bc862f3874459327c8b4cdf40c276c7e3f496",
+        "rev": "7204741c725648d4b954553c856139a7569a379f",
         "type": "github"
       },
       "original": {
@@ -362,11 +362,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
@@ -435,11 +435,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1796442799,
-        "narHash": "sha256-98A+6i9k8N+iwJlRE/yn3fSqunBIhaOjT3dCefCl1iI=",
+        "lastModified": 1796612258,
+        "narHash": "sha256-+cLKc5cf+2JEJI0A+ImyYnbfs72TKg1578pzoow427s=",
         "owner": "ananthakumaran",
         "repo": "paisa",
-        "rev": "3dab89cf3a8cb41d36445e6574ec033dc1539f40",
+        "rev": "43d184cb1f369532618b26e60b48fb500d681a38",
         "type": "github"
       },
       "original": {
@@ -453,11 +453,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1796441392,
-        "narHash": "sha256-EZ/JDa7vMFFxCMFxOjBmS1EK9rAUzMQg8mhgrmTlWLA=",
+        "lastModified": 1797050777,
+        "narHash": "sha256-YYNphV+OoUlJbm6YmE1XeET5HDfAV6b2tTRcIU5c+dI=",
         "owner": "getpaseo",
         "repo": "paseo",
-        "rev": "7526bf12603b392ccab4efb329c2dba9f37c4d87",
+        "rev": "553eef8348db51c9591d52a3bb6e7f32ad762e5a",
         "type": "github"
       },
       "original": {

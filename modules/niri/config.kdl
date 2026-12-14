@@ -251,6 +251,7 @@ binds {
 
 window-rule {
     match app-id="^firefox$"
+    match app-id="^chromium-browser$"
     default-column-width { proportion 1.0; }
 }
 

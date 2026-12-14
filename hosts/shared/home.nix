@@ -60,6 +60,7 @@ in
     ../../modules/pass.nix
     ../../modules/broot.nix
     ../../modules/ghostty.nix
+    ../../modules/herdr.nix
     #../../modules/wezterm.nix
     ../../modules/starship.nix
     #../../modules/vscodium.nix
@@ -107,7 +108,6 @@ in
     llm-packages.cursor-agent
     llm-packages.opencode
     #paseo.paseo
-    herdr
     code-cursor
     zed-editor-fhs
     psmisc
@@ -261,7 +261,7 @@ in
     mame-tools
     cemu
     ppsspp
-    #godot_4
+    godot
     unciv
     nethack
     ruffle
