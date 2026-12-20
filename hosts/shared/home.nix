@@ -213,6 +213,7 @@ in
     yoshimi
     yabridge
     yabridgectl
+    rapidraw
     davinci-resolve
 
     # accounting
