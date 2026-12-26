@@ -104,9 +104,10 @@ in
     lua-language-server
     stylua
     llm-packages.claude-code
-    llm-packages.kilocode-cli
-    llm-packages.cursor-agent
+    llm-packages.grok
+    llm-packages.grok-bot
     llm-packages.opencode
+    llm-packages.ovis
     #paseo.paseo
     code-cursor
     zed-editor-fhs

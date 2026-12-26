@@ -257,6 +257,9 @@ in
     enableSSHSupport = true;
   };
 
+  # for generic dynamically linked binaries
+  programs.nix-ld.enable = true;
+
   # Open ports in the firewall.
   networking.firewall = {
     enable = true;
