@@ -107,7 +107,6 @@ in
     llm-packages.grok
     llm-packages.grok-bot
     llm-packages.opencode
-    llm-packages.ovis
     #paseo.paseo
     code-cursor
     zed-editor-fhs
@@ -163,7 +162,7 @@ in
     htop
     btop
     mangohud
-    blueman
+    #blueman
     bluetui
     impala
     usbutils

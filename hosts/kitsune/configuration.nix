@@ -51,7 +51,12 @@
   # Tailscale setup
   services.tailscale.enable = true;
   networking.firewall.trustedInterfaces = [ config.services.tailscale.interfaceName ];
-  networking.firewall.allowedUDPPorts = [ config.services.tailscale.port ];
+  networking.firewall.allowedUDPPorts = [
+    config.services.tailscale.port
+    # for wiz devices
+    38899
+    38900
+  ];
   # Force tailscaled to use nftables (Critical for clean nftables-only systems)
   # This avoids the "iptables-compat" translation layer issues.
   systemd.services.tailscaled.serviceConfig.Environment = [
