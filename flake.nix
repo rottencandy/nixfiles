@@ -40,6 +40,10 @@
     paseo = {
       url = "github:getpaseo/paseo";
     };
+    owl = {
+      url = "github:rottencandy/openwizlight-cli";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

@@ -1,5 +1,6 @@
 {
   config,
+  inputs,
   pkgs,
   lib,
   ...
@@ -160,6 +161,9 @@ in
     systemd = {
       enable = true;
       restartIfChanged = true;
+    };
+    plugins = {
+      owlLights.src = "${inputs.owl}/dms-plugin";
     };
   };
 

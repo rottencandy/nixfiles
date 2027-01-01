@@ -169,6 +169,7 @@ in
     smartmontools
     nvme-cli
     solaar
+    inputs.owl.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # web
     ungoogled-chromium
