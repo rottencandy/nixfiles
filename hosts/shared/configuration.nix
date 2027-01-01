@@ -224,7 +224,14 @@ in
   services.dbus.enable = true;
   xdg.portal = {
     enable = true;
-    wlr.enable = true;
+    wlr = {
+      enable = true;
+      # make portal use slurp
+      settings.screencast = {
+        chooser_type = "simple";
+        chooser_cmd = "${pkgs.slurp}/bin/slurp -f %o -or";
+      };
+    };
     # gtk portal needed to make gtk apps happy (also needed for flatpak)
     extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
     # xdg-desktop-portal 1.17 reworked how portal implementations are loaded
